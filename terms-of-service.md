@@ -1,6 +1,6 @@
 # Clicker terms of use
 
-_Last updated: 6 October 2026_
+_Last updated: 10 December 2026_
 
 These terms cover your use of the Clicker app. By using Clicker you agree to them. If you do
 not agree, please do not use the app.
@@ -19,7 +19,7 @@ changes, or that it will be free of errors.
 or damage arising from your use of Clicker, or from being unable to use it.
 
 **Other companies' names.** Clicker is an independent app. It is not affiliated with,
-sponsored by or endorsed by Samsung or any other TV maker. Product names belong to their
+sponsored by or endorsed by Samsung, LG, Google or any other TV maker. Product names belong to their
 owners.
 
 **Privacy.** Clicker collects nothing. See the [privacy policy](privacy-policy.md).
